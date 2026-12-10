@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.pcap
+*.pcapng
+*.png
+!docs/*.png
